@@ -1,0 +1,81 @@
+.fundo_branco {
+    background-color: aliceblue;
+    width: 90%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.colecao_pedidos {
+    border: 1px black;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.pedido {
+ width: 250px;
+
+}
+
+img {
+    width: 100px;
+    height: 150px;
+    margin-left: 30%;
+    
+    
+}
+
+.pedido p {
+    color: black;
+    width: 250px;
+    font-size: 16px;
+    margin-left: 0px;
+    margin-top: -3px;
+    text-align: center;
+}
+
+.pedido h3 {
+    color: red;
+    text-align: center;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+
+    .fundo_branco {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .colecao_pedidos {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .pedido {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .pedido img {
+        width: 120px;
+        height: 170px;
+        margin-left: 0;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .pedido p {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .pedido h3 {
+        font-size: 18px;
+    }
+}

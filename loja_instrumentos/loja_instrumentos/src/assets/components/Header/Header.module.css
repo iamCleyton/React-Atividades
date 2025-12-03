@@ -1,0 +1,154 @@
+.fundo_imagem_background {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fundo_header {
+    width: 90%;
+    height: 300px;
+    background: url('../../imagens/guitarras_header.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+}
+
+.menu {
+    width: 40%;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 220px;
+    margin-right: 80px;
+    
+}
+
+a {
+    text-decoration: none;
+    color: brown;
+    cursor: pointer;
+}
+
+.fundo_transparente {
+    width: 90%;
+    height: 500px;
+    background-color: rgba(255, 0, 0, 0.205);
+    display: flex;
+    align-items: center;
+    
+}
+
+.fundo_vermelho {
+    width: 100%;
+    height: 480px;
+    background-color: rgb(175, 7, 7);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.caixa_fundo {
+    width: 750px;
+    height: 400px;
+    background-color: rgba(223, 177, 177, 0.74);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.caixa_fundo_imagem {
+    width: 750px;
+    height: 400px;
+    background: url('../../imagens/loja.jpg');
+    background-size: cover;
+}
+
+h1 {
+    color: white;
+    font-weight: 1000;
+    text-align: left;
+    margin-left: 50px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    text-align: justify;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+@media (max-width: 900px) {
+
+
+    .menu {
+        width: 90%;
+        margin: 0;
+        margin-top: 200px;
+        justify-content: center;
+        gap: 15px;
+        font-size: 14px;
+    }
+
+
+   
+    .fundo_transparente {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .fundo_vermelho {
+        flex-direction: column; 
+        height: auto;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .caixa_fundo,
+    .caixa_fundo_imagem {
+        width: 95%;
+        height: auto;
+    }
+
+    .caixa_fundo_imagem {
+        height: 250px; 
+        background-position: center;
+    }
+
+    h1, p {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .menu {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .fundo_header {
+        height: 250px;
+    }
+
+    .caixa_fundo_imagem {
+        height: 200px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}

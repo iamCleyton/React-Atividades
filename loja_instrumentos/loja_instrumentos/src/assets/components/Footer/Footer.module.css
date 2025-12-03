@@ -1,0 +1,42 @@
+footer {
+    width: 90%;
+    height: 200px;
+    background-color: black;
+    margin: 0 auto;
+}
+
+
+.titulos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulos h1 {
+    margin-top: 20px;
+    font-size: 22px;
+    color: rgb(206, 206, 206);
+    text-align: center;
+}
+
+.titulos p {
+    font-size: 18px;
+    color: rgb(206, 206, 206);
+    text-align: center;
+}
+
+.imagens_footer {
+    display: flex;
+    width: 20%;
+    justify-content: center;
+    margin: auto;
+    margin-top: 20px;
+    gap: 30px;
+    
+}
+
+.imagens_footer img {
+    width: 40px;
+    height: 40px;
+    margin: 0;
+}
